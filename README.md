@@ -1,1 +1,2 @@
-# Correcci-n-monetaria-de-los-estados-contables
+# Corrección-monetaria-de-los-estados-contables
+En todo estudio precedente, así como en la prospección financiera que se verá más adelante, se ha hecho y se hará omisión voluntaria de referirse en cada caso a un serio problema que afecta señaladamente cualquier conclusión que se obtenga mediante el análisis de estados, que como los mencionados, se confeccionan en unidades monetarias. Dicho problema está relacionado a la variación del valor intrínseco de la expresión en que se manifiestan. 
